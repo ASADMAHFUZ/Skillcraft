@@ -23,11 +23,14 @@ Pages: `login.html`, `register.html`, `account.html`
 
 ## Deploy on Vercel
 
+This project is **HTML + CSS + JavaScript** (not Next.js).
+
 1. Import the GitHub repo in Vercel
-2. Framework Preset: **Other**
-3. Root directory: project root
-4. No build command needed (static HTML/CSS/JS)
-5. Deploy
+2. **Application Preset / Framework:** choose **Other** (not Next.js)
+3. Root Directory: `./`
+4. Build Command: leave empty
+5. Output Directory: `.`
+6. Deploy
 
 ## Project structure
 
