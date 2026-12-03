@@ -25,7 +25,11 @@ export const metadata: Metadata = {
   },
   description:
     "Level up your skills with live interactive courses, recorded masterclasses, and expert mentorship on Skillcraft.",
-  icons: { icon: "/assets/logo.png" },
+  icons: {
+    icon: [{ url: "/favicon.png", type: "image/png" }],
+    apple: [{ url: "/favicon.png", type: "image/png" }],
+    shortcut: "/favicon.png",
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
