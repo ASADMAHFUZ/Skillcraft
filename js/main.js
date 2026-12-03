@@ -49,6 +49,10 @@
     `;
   }
 
+  function userInitial(user) {
+    return (user?.name || user?.email || "S").trim().charAt(0).toUpperCase();
+  }
+
   function renderHeader(active) {
     const mount = $("#site-header");
     if (!mount) return;
@@ -62,13 +66,43 @@
       .join("");
 
     const authDesktop = user
-      ? `<a class="btn btn-outline desktop-only" href="account.html">${user.name.split(" ")[0]}</a>
-         <button class="btn btn-ghost desktop-only" type="button" data-logout>Logout</button>`
+      ? `
+        <a class="btn-dashboard desktop-only" href="account.html">
+          <span class="dash-icon">▦</span> Dashboard
+        </a>
+        <div class="user-menu desktop-only" data-user-menu>
+          <button class="user-menu-trigger" type="button" aria-label="Open profile menu" data-user-toggle>
+            <span class="user-avatar">${userInitial(user)}</span>
+            <span class="user-menu-bars">☰</span>
+          </button>
+          <div class="user-dropdown" data-user-dropdown>
+            <div class="user-card">
+              <div class="user-card-avatar">${userInitial(user)}</div>
+              <div class="user-card-meta">
+                <div class="user-card-top">
+                  <strong>${user.name}</strong>
+                  <span class="user-badge">✓ Get Badge</span>
+                </div>
+                <span class="user-email">${user.email}</span>
+              </div>
+            </div>
+            <a class="user-link" href="account.html"><span>✔ Verify Identity</span><span>›</span></a>
+            <a class="user-link" href="courses.html"><span>📹 Join Class</span><span>›</span></a>
+            <a class="user-link" href="courses.html"><span>📚 My Courses</span><span>›</span></a>
+            <a class="user-link" href="account.html"><span>📱 Device Management</span><span>›</span></a>
+            <div class="user-dropdown-footer">
+              <a class="user-foot-btn" href="account.html">👤 Profile</a>
+              <button class="user-foot-btn" type="button" data-logout>Logout ⎋</button>
+            </div>
+          </div>
+        </div>`
       : `<a class="btn btn-ghost desktop-only" href="register.html">Register</a>
          <a class="btn btn-primary desktop-only" href="login.html">Login</a>`;
 
     const authMobile = user
-      ? `<a href="account.html">My Account</a>
+      ? `<a href="account.html">Dashboard</a>
+         <a href="account.html">Profile</a>
+         <a href="courses.html">My Courses</a>
          <button type="button" data-logout>Logout</button>`
       : `<a href="register.html">Register</a>
          <a href="login.html">Login</a>`;
@@ -93,6 +127,19 @@
     const toggle = $("[data-menu-toggle]", mount);
     const mobile = $("[data-mobile-nav]", mount);
     toggle?.addEventListener("click", () => mobile.classList.toggle("open"));
+
+    const userToggle = $("[data-user-toggle]", mount);
+    const userMenu = $("[data-user-menu]", mount);
+    userToggle?.addEventListener("click", (e) => {
+      e.stopPropagation();
+      userMenu?.classList.toggle("open");
+    });
+
+    document.addEventListener("click", (e) => {
+      if (userMenu && !userMenu.contains(e.target)) {
+        userMenu.classList.remove("open");
+      }
+    });
 
     $all("[data-logout]", mount).forEach((btn) => {
       btn.addEventListener("click", () => {
