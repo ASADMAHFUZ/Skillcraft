@@ -314,6 +314,25 @@ p {
   background: #fff;
   border: 1px solid var(--border);
 }
+.visual-card.photo-card {
+  padding: 0;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid var(--border);
+}
+.visual-card.photo-card img {
+  width: 100%;
+  height: 112px;
+  object-fit: cover;
+  display: block;
+}
+.visual-card.photo-card .photo-card-body {
+  padding: 0.9rem 1rem 1rem;
+}
+.visual-card.photo-card h3 {
+  margin-top: 0.35rem;
+  font-size: 0.95rem;
+}
 .visual-card h3 {
   font-size: 1.2rem;
   margin-top: 2rem;
@@ -454,10 +473,14 @@ p {
 
 .course-cover {
   position: relative;
-  min-height: 160px;
+  min-height: 176px;
   padding: 1rem;
   color: #fff;
   background: linear-gradient(135deg, #ff9a1f, #e85d04);
+}
+
+.course-cover.has-image {
+  background-color: #1a1d24;
 }
 
 .course-cover.dark {

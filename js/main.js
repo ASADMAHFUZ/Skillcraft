@@ -15,9 +15,12 @@
   }
 
   function courseCard(course) {
+    const coverStyle = course.image
+      ? `style="background-image:linear-gradient(180deg,rgba(15,17,21,.15),rgba(15,17,21,.72)),url('${course.image}');background-size:cover;background-position:center"`
+      : "";
     return `
       <article class="course-card" id="${course.id}">
-        <div class="course-cover ${course.tone === "orange" ? "" : course.tone}">
+        <div class="course-cover has-image ${course.tone === "orange" ? "" : course.tone}" ${coverStyle}>
           <div class="badges">
             <span class="badge">${course.status}</span>
             <span class="badge dark">${course.admission}</span>

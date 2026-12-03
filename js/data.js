@@ -13,7 +13,7 @@ window.SkillcraftData = {
     { href: "contact.html", label: "Contact", id: "contact" },
   ],
   stats: [
-    { label: "Total Learners", value: "1,500+", tone: "warm" },
+    { label: "Total Learners", value: "200+", tone: "warm" },
     { label: "Experience Teachers", value: "10+", tone: "amber" },
     { label: "Success Rate", value: "90%", tone: "soft" },
     { label: "Course Available", value: "5+", tone: "peach" },
@@ -42,6 +42,7 @@ window.SkillcraftData = {
       status: "Live",
       admission: "Admission Open",
       tone: "orange",
+      image: "assets/courses/flutter.jpg",
     },
     {
       id: "django-mastering",
@@ -57,6 +58,7 @@ window.SkillcraftData = {
       status: "Live",
       admission: "Admission Open",
       tone: "dark",
+      image: "assets/courses/django.jpg",
     },
     {
       id: "uiux-foundations",
@@ -72,6 +74,7 @@ window.SkillcraftData = {
       status: "Recorded",
       admission: "Admission Open",
       tone: "warm",
+      image: "assets/courses/uiux.jpg",
     },
     {
       id: "video-editing-pro",
@@ -87,6 +90,7 @@ window.SkillcraftData = {
       status: "Live",
       admission: "Admission Open",
       tone: "amber",
+      image: "assets/courses/video.jpg",
     },
   ],
   reviews: [
