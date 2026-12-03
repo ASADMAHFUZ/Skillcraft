@@ -162,13 +162,29 @@ p {
   gap: 0.5rem;
 }
 
+.btn-courses {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  border-radius: 0.7rem;
+  padding: 0.65rem 0.95rem;
+  background: #f3f4f6;
+  color: var(--ink);
+  font-size: 0.88rem;
+  font-weight: 700;
+}
+
+.btn-courses:hover {
+  background: #e8eaee;
+}
+
 .btn-dashboard {
   display: inline-flex;
   align-items: center;
   gap: 0.45rem;
   border-radius: 0.7rem;
   padding: 0.65rem 1rem;
-  background: var(--ink);
+  background: #171a21;
   color: #fff;
   font-size: 0.88rem;
   font-weight: 700;
@@ -208,14 +224,34 @@ p {
 }
 
 .user-menu-bars {
-  width: 34px;
-  height: 34px;
+  width: 36px;
+  height: 36px;
   border-radius: 999px;
   display: grid;
+  place-content: center;
+  gap: 3px;
+  background: #f3f4f6;
+}
+
+.user-menu-bars i {
+  display: block;
+  width: 14px;
+  height: 2px;
+  border-radius: 2px;
+  background: #171a21;
+}
+
+.user-link-left {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.u-ico {
+  width: 1.1rem;
+  display: inline-grid;
   place-items: center;
-  background: var(--surface-soft);
-  color: var(--ink);
-  font-size: 0.95rem;
+  opacity: 0.85;
 }
 
 .user-dropdown {
