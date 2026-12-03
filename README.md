@@ -1,45 +1,49 @@
 # Skillcraft
 
-Responsive e-learning platform website (inspired by Learn with Noman), branded with the Skillcraft logo and yellow–orange color system.
+Responsive e-learning website built with **HTML, CSS, and JavaScript**.
 
-## Stack (Vercel-ready)
+Inspired by Learn with Noman layout, branded with Skillcraft logo and yellow–orange colors.
 
-- **Next.js 16** (App Router)
-- **React 19**
-- **Tailwind CSS 4**
-- **TypeScript**
-
-## Local development
+## Run locally
 
 ```bash
-npm install
-npm run dev
+npm start
 ```
 
-Open [http://localhost:3000](http://localhost:3000).
+Open [http://localhost:3000](http://localhost:3000)
 
-## Scripts
+Or open `index.html` directly in a browser.
 
-| Command | Description |
-| --- | --- |
-| `npm run dev` | Start local development server |
-| `npm run build` | Production build |
-| `npm run start` | Run production server locally |
-| `npm run lint` | Lint the project |
+## Login
+
+- Email / username: `skillcraft@gmail.com` (username `skillcraft` also works)
+- Password: `12345654321`
+
+Pages: `login.html`, `register.html`, `account.html`
 
 ## Deploy on Vercel
 
-1. Push this repository to GitHub.
-2. Import the repo in [Vercel](https://vercel.com/new).
-3. Framework preset: **Next.js** (auto-detected).
-4. Build command: `npm run build`
-5. Output: handled automatically by Next.js.
-6. Click **Deploy**.
+1. Import the GitHub repo in Vercel
+2. Framework Preset: **Other**
+3. Root directory: project root
+4. No build command needed (static HTML/CSS/JS)
+5. Deploy
 
-No extra server config is required for Vercel.
+## Project structure
 
-## Brand colors
-
-- Gradient accent: `#FFD23F` → `#FF7A18`
-- Dark / ink: `#0F1115`
-- Background: `#FFFFFF`
+```
+index.html
+courses.html
+about.html
+contact.html
+blog.html
+login.html
+register.html
+account.html
+css/styles.css
+js/data.js
+js/auth.js
+js/main.js
+server.js
+assets/logo.png
+```
